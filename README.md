@@ -129,4 +129,38 @@
 
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
 
+  ### `> open source`
+
+  Pull requests to open source AI projects, with their current status.
+
+  <table>
+  <tr>
+  <td align="center" width="80"><a href="https://github.com/docling-project"><img src="https://avatars.githubusercontent.com/u/188446108?s=96&v=4" width="48" height="48" alt="docling-project on GitHub" /></a></td>
+  <td><b><a href="https://github.com/docling-project/docling">Docling</a></b><br/>Page numbers and positions for everything on an OpenDocument slide</td>
+  <td align="center"><a href="https://github.com/docling-project/docling/pull/6381"><img src="https://img.shields.io/github/pulls/detail/state/docling-project/docling/6381?style=flat-square&label=%236381" alt="Pull request 6381" /></a></td>
+  </tr>
+  <tr>
+  <td align="center" width="80"><a href="https://github.com/data-privacy-stack"><img src="https://avatars.githubusercontent.com/u/275623515?s=96&v=4" width="48" height="48" alt="data-privacy-stack on GitHub" /></a></td>
+  <td><b><a href="https://github.com/data-privacy-stack/presidio">Presidio</a></b><br/>Detection of Kenyan KRA PINs as personal data</td>
+  <td align="center"><a href="https://github.com/data-privacy-stack/presidio/pull/2761"><img src="https://img.shields.io/github/pulls/detail/state/data-privacy-stack/presidio/2761?style=flat-square&label=%232761" alt="Pull request 2761" /></a></td>
+  </tr>
+  <tr>
+  <td align="center" width="80"><a href="https://github.com/pipecat-ai"><img src="https://avatars.githubusercontent.com/u/169612734?s=96&v=4" width="48" height="48" alt="pipecat-ai on GitHub" /></a></td>
+  <td><b><a href="https://github.com/pipecat-ai/pipecat">Pipecat</a></b><br/>Swahili numbers, money, units and dates for voice agents</td>
+  <td align="center"><a href="https://github.com/pipecat-ai/pipecat/pull/7750"><img src="https://img.shields.io/github/pulls/detail/state/pipecat-ai/pipecat/7750?style=flat-square&label=%237750" alt="Pull request 7750" /></a></td>
+  </tr>
+  <tr>
+  <td align="center" width="80"><a href="https://github.com/promptfoo"><img src="https://avatars.githubusercontent.com/u/137907881?s=96&v=4" width="48" height="48" alt="promptfoo on GitHub" /></a></td>
+  <td><b><a href="https://github.com/promptfoo/promptfoo">promptfoo</a></b><br/>Fix for valid SQL such as <code>SELECT NOT active</code> failing the SQL check</td>
+  <td align="center"><a href="https://github.com/promptfoo/promptfoo/pull/13638"><img src="https://img.shields.io/github/pulls/detail/state/promptfoo/promptfoo/13638?style=flat-square&label=%2313638" alt="Pull request 13638" /></a></td>
+  </tr>
+  <tr>
+  <td align="center" width="80"><a href="https://github.com/livekit"><img src="https://avatars.githubusercontent.com/u/69438833?s=96&v=4" width="48" height="48" alt="livekit on GitHub" /></a></td>
+  <td><b><a href="https://github.com/livekit/agents">LiveKit Agents</a></b><br/>Fix for voice replies delayed by sentences that end in words like “ATMs.”</td>
+  <td align="center"><a href="https://github.com/livekit/agents/pull/9609"><img src="https://img.shields.io/github/pulls/detail/state/livekit/agents/9609?style=flat-square&label=%239609" alt="Pull request 9609" /></a></td>
+  </tr>
+  </table>
+
+  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
+
   </div>
