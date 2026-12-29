@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=0A84FF&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=80&lines=Nimrod+Nyongesa;Fullstack+Engineer+%7C+AI+Systems+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3000&pause=1000&color=0A84FF&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=80&lines=Nimrod+Nyongesa;Software+Engineer+%7C+AI+Solutions+Architect" alt="Typing SVG" />
 
   <br/>
 
@@ -121,11 +121,11 @@
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
 
   ### `> featured`
-<img width="1905" height="947" alt="COURSE2" src="https://github.com/user-attachments/assets/488b3a13-e158-4792-9a5a-3577eefe8c5a" />
 
- 
-  **[Computer Deconstructed](https://learn.inkwell.sale)** — Interactive hardware education from silicon up.
-  16 chapters. 67+ hand-coded SVG illustrations. Zero frameworks. Vanilla JS all the way down.
+  <a href="https://www.replayhq.com"><img src="assets/replay.gif" alt="Scrolling through the Replay homepage: AI sales roleplays, competitions, sales labs and LMS integration" width="100%" /></a>
+
+  **[Replay](https://www.replayhq.com)** — Sales training software for university sales programs.
+  AI roleplays with scoring, sales labs and competitions, built into the LMS.
 
   <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" alt="line" width="100%">
 
